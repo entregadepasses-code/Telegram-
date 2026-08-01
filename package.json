@@ -1,0 +1,16 @@
+{
+  "name": "likebr",
+  "version": "1.0.3",
+  "description": "Automate Free Fire tasks. Multi-region support. 100% free on Telegram.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "bash start.sh"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "chalk": "^4.1.2",
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "author": "CLEIVI",
+  "license": "CLV"
+}
